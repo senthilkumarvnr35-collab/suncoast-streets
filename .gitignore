@@ -1,0 +1,14 @@
+# Godot 4 cache and generated files
+.godot/
+.nomedia
+
+# Build / export outputs
+build/
+*.apk
+*.aab
+*.pck
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

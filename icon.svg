@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#sky)"/>
+  <circle cx="128" cy="128" r="66" fill="url(#sun)"/>
+  <rect x="0" y="168" width="256" height="88" rx="0" fill="#0f172a"/>
+  <path d="M128 168 L108 256 L148 256 Z" fill="#1e293b"/>
+  <rect x="125" y="182" width="6" height="18" rx="2" fill="#facc15"/>
+  <rect x="124" y="216" width="8" height="26" rx="2" fill="#facc15"/>
+  <!-- Palm tree silhouettes -->
+  <path d="M44 176 Q52 135 64 102" stroke="#0f172a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M64 102 Q36 86 18 100 M64 102 Q44 74 78 72 M64 102 Q90 88 106 106 M64 102 Q80 112 90 132" stroke="#0f172a" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M212 176 Q204 135 192 102" stroke="#0f172a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M192 102 Q220 86 238 100 M192 102 Q212 74 178 72 M192 102 Q166 88 150 106 M192 102 Q176 112 166 132" stroke="#0f172a" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- Stylized star -->
+  <polygon points="128,28 134,44 151,44 137,54 142,70 128,60 114,70 119,54 105,44 122,44" fill="#fef08a"/>
+</svg>
